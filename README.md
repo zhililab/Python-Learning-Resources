@@ -61,10 +61,10 @@ The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
 * **andrewyng/openworker** – No description provided.
+* **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
 * **ethanplusai/sellbird** – Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
 * **vllm-project/vllm** – A high-throughput and memory-efficient inference and serving engine for LLMs
 * **Shubhamsaboo/awesome-llm-apps** – 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-* **airbytehq/airbyte** – Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
