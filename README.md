@@ -60,11 +60,11 @@ For a comprehensive reference, consult the full PEP 8 document【61536897467761
 The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
-* **jundot/omlx** – LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-* **unslothai/unsloth** – Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-* **Alishahryar1/free-claude-code** – Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
-* **figma/mcp-server-guide** – A guide on how to use the Figma MCP server
 * **andrewyng/openworker** – No description provided.
+* **jundot/omlx** – LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+* **RinDig/icm-architect** – Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+* **unslothai/unsloth** – Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+* **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-07_
