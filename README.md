@@ -60,11 +60,11 @@ For a comprehensive reference, consult the full PEP 8 document【61536897467761
 The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
-* **openai/skills** – Skills Catalog for Codex
-* **Alishahryar1/free-claude-code** – Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+* **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
 * **NousResearch/hermes-agent** – The agent that grows with you
 * **shiyu-coder/Kronos** – Kronos: A Foundation Model for the Language of Financial Markets
-* **k2-fsa/OmniVoice** – High-Quality Voice Cloning TTS for 600+ Languages
+* **microsoft/markitdown** – Python tool for converting files and office documents to Markdown.
+* **Anjok07/ultimatevocalremovergui** – GUI for a Vocal Remover that uses Deep Neural Networks.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_
