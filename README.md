@@ -61,10 +61,10 @@ The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
 * **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
-* **NousResearch/hermes-agent** – The agent that grows with you
-* **shiyu-coder/Kronos** – Kronos: A Foundation Model for the Language of Financial Markets
-* **microsoft/markitdown** – Python tool for converting files and office documents to Markdown.
-* **Anjok07/ultimatevocalremovergui** – GUI for a Vocal Remover that uses Deep Neural Networks.
+* **jamwithai/production-agentic-rag-course** – No description provided.
+* **vllm-project/vllm-ascend** – Community maintained hardware plugin for vLLM on Huawei Ascend
+* **beenuar/AiSOC** – Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
+* **wshobson/agents** – Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
