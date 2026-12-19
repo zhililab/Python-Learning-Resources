@@ -62,9 +62,9 @@ Here are some of the Python repositories trending on GitHub today:
 
 * **google-gemini/gemini-skills** – Skills for the Gemini API, SDK and model/agent interactions
 * **commaai/openpilot** – openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-* **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
 * **vllm-project/vllm-ascend** – Community maintained hardware plugin for vLLM on Huawei Ascend
-* **anthropics/knowledge-work-plugins** – Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork
+* **NVIDIA/physicsnemo** – PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
+* **anthropics/claude-plugins-official** – Official, Anthropic-managed directory of high quality Claude Code Plugins.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-18_
+_Last updated: 2026-12-19_
