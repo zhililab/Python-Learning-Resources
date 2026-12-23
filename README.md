@@ -60,11 +60,11 @@ For a comprehensive reference, consult the full PEP 8 document【61536897467761
 The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
-* **sickn33/agentic-awesome-skills** – 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+* **NVIDIA/NOCA** – NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 * **google/GNM** – An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-* **debpalash/VoiceStudio** – VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-* **HKUDS/Vibe-Trading** – "Vibe-Trading: Your Personal Trading Agent"
-* **NVIDIA/garak** – the LLM vulnerability scanner
+* **kalil0321/reverse-api-engineer** – Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+* **google/skills** – Agent Skills for Google products and technologies
+* **sickn33/agentic-awesome-skills** – 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-23_
