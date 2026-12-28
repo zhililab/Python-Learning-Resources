@@ -62,9 +62,9 @@ Here are some of the Python repositories trending on GitHub today:
 
 * **Thysrael/Horizon** – 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 * **0x0funky/agent-sprite-forge** – Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-* **nextlevelbuilder/ui-ux-pro-max-skill** – An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-* **kalil0321/reverse-api-engineer** – Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-* **future-agi/future-agi** – Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
+* **Panniantong/Agent-Reach** – Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+* **sergebulaev/linkedin-skills** – Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+* **opendatalab/MinerU** – Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-27_
+_Last updated: 2026-12-28_
