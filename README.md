@@ -60,11 +60,11 @@ For a comprehensive reference, consult the full PEP 8 document【61536897467761
 The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
-* **Thysrael/Horizon** – 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 * **0x0funky/agent-sprite-forge** – Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-* **Panniantong/Agent-Reach** – Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-* **sergebulaev/linkedin-skills** – Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-* **opendatalab/MinerU** – Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+* **Thysrael/Horizon** – 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+* **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
+* **NVIDIA/warp** – A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+* **yushui2022/Moltskin-Browser** – Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-29_
