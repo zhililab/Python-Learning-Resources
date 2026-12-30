@@ -61,10 +61,10 @@ The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
 * **0x0funky/agent-sprite-forge** – Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-* **Thysrael/Horizon** – 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 * **BitterSecurity/Decepticon** – Autonomous Hacking Agent for Red Team
-* **NVIDIA/warp** – A Python framework for GPU-accelerated simulation, robotics, and machine learning.
-* **yushui2022/Moltskin-Browser** – Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+* **Thysrael/Horizon** – 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+* **Panniantong/Agent-Reach** – Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+* **NousResearch/hermes-agent** – The agent that grows with you
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2026-12-29_
+_Last updated: 2026-12-30_
