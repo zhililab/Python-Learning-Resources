@@ -60,11 +60,11 @@ For a comprehensive reference, consult the full PEP 8 document【61536897467761
 The open‑source community produces a wealth of high‑quality projects.
 Here are some of the Python repositories trending on GitHub today:
 
-* **0x0funky/agent-sprite-forge** – Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-* **opendatalab/MinerU** – Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-* **soxoj/maigret** – 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
-* **bytedance/deer-flow** – An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 * **OpenBMB/MiniCPM-o** – See, listen, and speak while thinking and acting.
+* **soxoj/maigret** – 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+* **unslothai/unsloth** – Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+* **huggingface/speech-to-speech** – Build voice agents with open-source models
+* **NVIDIA/SkillEvaluator** – Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
 For further inspiration, check out established resources such as
 **system‑design‑primer** for learning how to design large‑scale
 systems【836895632859947†L206-L217】 and **awesome‑python**, a curated list of
@@ -72,4 +72,4 @@ libraries and frameworks【836895632859947†L223-L236】.  The **TheAlgorithms/
 repository implements many algorithms in Python and is updated
 regularly【836895632859947†L240-L251】.
 
-_Last updated: 2027-01-01_
+_Last updated: 2027-01-02_
